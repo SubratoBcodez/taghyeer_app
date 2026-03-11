@@ -2,6 +2,22 @@
 
 A new Flutter project.
 
+Flutter Developer Technical Assignment
+Taghyeer Technologies.
+
+Objective
+This assignment evaluates core mid-level Flutter development skills:
+● Clean Architecture
+● State Management
+● API Integration
+● Pagination
+● Login & Session Handling
+● Local Caching
+● Navigation Structure
+● Error Handling
+● Theme Management
+● UI/UX Implementation
+
 ## Getting Started
 
 This project is a starting point for a Flutter application.
